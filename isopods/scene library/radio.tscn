@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://6agn5dtyl4m2"]
+
+[ext_resource type="AudioStream" uid="uid://i800wxbb4vtk" path="res://Relaxed Scene.mp3" id="1_g24rh"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" unique_id=1101702736]
+stream = ExtResource("1_g24rh")
+autoplay = true
